@@ -1,0 +1,10 @@
+nome = str(input("Escreva seu nome:"))
+nascimento = str(input("Escreva sua data de nascimento:"))
+altura = float(input("Escreva sua altura:"))
+peso = float(input("Escreva seu peso:"))
+
+print("Olá", nome, "seja bem vindo ao sistema Python!")
+print("Aqui estão suas inforamações:")
+print("Data de Nascimento:", nascimento)
+print("Altura:", altura)
+print("Peso:", peso)
